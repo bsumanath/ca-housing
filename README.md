@@ -9,8 +9,12 @@ from demographic and economic features, using a dataset built from public source
 | Source | Method | Status |
 |---|---|---|
 | Wikipedia: CA cities & counties | Web scraping (requests + BeautifulSoup) | Done |
-| Zillow Research home values | File download | Next |
-| US Census ACS | REST API | Planned |
+| Zillow Research home values | File download | Done |
+| US Census ACS | REST API | Next |
+|               |         |     |
+
+
+
 
 ## Run locally (Linux / WSL)
     python3 -m venv .venv
